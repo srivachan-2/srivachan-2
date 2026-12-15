@@ -1,35 +1,79 @@
-# Hi, I'm Srivachan 👋
 
-### Java Developer | Full-Stack Enthusiast | AI Explorer
+<div align="center">
 
-I enjoy building practical applications, exploring new technologies, and turning ideas into real-world projects.
+# 👋 Hey, I'm Srivachan
 
-- 💻 Exploring Java, Spring Boot, Python and JavaScript
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🚀 Building real-world projects and applications
-- 📚 Always learning and improving my development skills
+### Java Developer | Spring Boot | Python | AI & ML
 
-### 🛠️ Tech Stack
+Building ideas into real-world applications 🚀
 
-**Languages:** Java, Python, JavaScript, HTML, SQL
+[![GitHub](https://img.shields.io/badge/GitHub-srivachan--2-181717?style=for-the-badge&logo=github)](https://github.com/srivachan-2)
 
-**Backend:** Spring Boot
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%"/>
 
-**Interests:** AI, Machine Learning, Web Development
+</div>
 
-### 🚀 Featured Projects
+## 👨‍💻 About Me
 
-- **Kizuna AI** – Agentic India-Japan Market Entry Intelligence Platform
-- **Momo AI** – AI Chatbot
-- **Vehicle Rental** – Vehicle rental application
-- **Grad Guru** – Multi-document RAG application
-- **Portfolio Review** – Portfolio-related web project
-- **Omkarvia Interiors** – Interior design website
+- 💻 Interested in Java Development and Backend Engineering.
+- 🌱 Exploring Spring Boot, Python and Artificial Intelligence.
+- 🤖 Interested in AI, Machine Learning and Generative AI.
+- 🚀 Building practical projects to solve real-world problems.
+- 🎯 Working towards becoming a skilled Software Developer.
 
-### 🎯 My Goal
+## 🛠️ Tech Stack
 
-To become a skilled software developer by building meaningful applications and continuously learning emerging technologies.
+<div align="center">
 
-### 🤝 Let's Connect
+<img src="https://skillicons.dev/icons?i=java,spring,python,js,html,css,mysql,git,github,vscode&perline=5" />
 
-I'm always open to learning, collaboration and interesting development opportunities.
+</div>
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| [Kizuna AI](https://github.com/srivachan-2/kizuna-ai) | Agentic India-Japan Market Entry Intelligence Platform |
+| [Momo AI](https://github.com/srivachan-2/Momo-AI) | AI Chatbot |
+| [Vehicle Rental](https://github.com/srivachan-2/Vehicle-Rental) | Vehicle Rental Application |
+| [Grad Guru](https://github.com/srivachan-2/grad-guru-multi-document-rag) | Multi-Document RAG Application |
+| [Portfolio Review](https://github.com/srivachan-2/portfolio-review) | Portfolio Review Project |
+| [Omkarvia Interiors](https://github.com/srivachan-2/omkarvia-interiors) | Interior Design Website |
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=srivachan-2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srivachan-2&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=srivachan-2&theme=tokyonight&hide_border=true" />
+
+</div>
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="mailto:srivachan2@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/srivachan-2">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Code. Learn. Build. Repeat.
+
+*Always learning, always growing.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+
+</div>
