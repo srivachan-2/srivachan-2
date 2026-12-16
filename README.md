@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Srivachan
+# 👋 Hey, I'm Sri vachan
 
 ### Java Developer | Spring Boot | Python | AI & ML
 
